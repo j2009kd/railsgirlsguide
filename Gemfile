@@ -13,6 +13,7 @@ gem "sprockets-rails"
 gem "sqlite3", "~> 2.10"
 
 gem "carrierwave"
+gem "mini_magick"
 
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", "~> 7.2"
@@ -74,3 +75,4 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver", "~> 4.11"
 end
+
